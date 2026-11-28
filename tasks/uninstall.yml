@@ -72,6 +72,7 @@
               {{ headplane_container_network }}
           register: headplane_network_deletion_result
           changed_when: headplane_container_network in headplane_network_deletion_result.stdout
+          failed_when: headplane_network_deletion_result.rc != 0 and 'not found' not in headplane_network_deletion_result.stderr
 
 - name: Check existence of Headplane local data path
   ansible.builtin.stat:
