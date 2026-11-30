@@ -23,7 +23,7 @@ headplane_version: 0.8.2
 headplane_uid: ""
 headplane_gid: ""
 
-headplane_arch: amd64
+headplane_architecture: amd64
 
 # The scheme used for serving Headplane.
 # Set this to the browser-facing scheme, including when TLS terminates at an external proxy.

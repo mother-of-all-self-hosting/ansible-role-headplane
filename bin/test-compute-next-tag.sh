@@ -41,7 +41,7 @@ headplane_identifier: headplane
 
 # renovate: datasource=docker depName=ghcr.io/tale/headplane versioning=semver
 headplane_version: $1
-headplane_arch: amd64
+headplane_architecture: amd64
 
 headplane_container_image: "{{ headplane_container_image_registry_prefix }}tale/headplane:{{ headplane_container_image_tag }}"
 headplane_container_image_tag: "{{ headplane_version }}"
