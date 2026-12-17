@@ -43,7 +43,7 @@ pip3 install -r ./molecule/requirements.txt
 
 ## Scenarios
 
-Currently there is one testing scenario available.
+Currently these testing scenarios are available:
 
 ### `default`
 
@@ -56,6 +56,10 @@ Headplane is a web UI for [Headscale](https://headscale.net/) and says very litt
 - Headplane reports having parsed the Headscale configuration file that the Headscale role wrote.
 - The container healthcheck reaches `healthy`, which additionally requires the writable `/tmp` the role mounts and the non-default HTTP port the role configures.
 - The running container's OCI version label matches `headplane_version`.
+
+### `default-stale-container`
+
+Tests that Headplane is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
 
 ## Running
 
