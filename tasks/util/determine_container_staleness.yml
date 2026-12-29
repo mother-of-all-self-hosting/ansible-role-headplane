@@ -59,6 +59,7 @@
       loop:
         - "{{ headplane_base_path }}/env"
         - "{{ headplane_base_path }}/labels"
+        - "{{ headplane_base_path }}/config.yaml"
         - "{{ devture_systemd_docker_base_systemd_path }}/{{ headplane_identifier }}.service"
 
 - name: Determine whether Headplane container is stale
